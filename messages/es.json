@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "title": "Alt165 | Construimos el Futuro de la Web",
+    "description": "Plataformas web de alto rendimiento para la próxima generación de empresas digitales."
+  },
+  "nav": {
+    "services": "Servicios",
+    "portfolio": "Portafolio",
+    "process": "Proceso",
+    "contact": "Contacto",
+    "getQuote": "Cotizar",
+    "startProject": "Iniciar Proyecto"
+  },
+  "hero": {
+    "badge": "Excelencia en Ingeniería",
+    "titlePart1": "Construimos el",
+    "titleHighlight": "Futuro",
+    "titlePart2": "de la Web",
+    "description": "Plataformas web de alto rendimiento para la próxima generación de empresas digitales. Transformamos lógica compleja en interfaces elegantes.",
+    "cta": "Iniciar Proyecto",
+    "viewPortfolio": "Ver Portafolio",
+    "liveOps": "Operaciones en Vivo",
+    "uptime": "Disponibilidad",
+    "speed": "Velocidad",
+    "security": "Seguridad",
+    "encrypted": "Encriptado L7"
+  },
+  "services": {
+    "sectionLabel": "Nuestra Experiencia",
+    "title": "Diseñado para Escalar, Creado para Humanos.",
+    "subtitle": "Especializados en desarrollo de software de vanguardia para impulsar tu crecimiento digital.",
+    "webDev": {
+      "title": "Desarrollo Web",
+      "description": "Construcción de plataformas escalables y responsivas usando frameworks modernos como React, Next.js y Vue."
+    },
+    "cloud": {
+      "title": "Arquitectura Cloud",
+      "description": "Soluciones cloud-native robustas para sistemas de alta disponibilidad impulsados por AWS y Azure."
+    },
+    "uiux": {
+      "title": "Ingeniería UI/UX",
+      "description": "Diseño centrado en el humano combinado con código de alto rendimiento para impulsar engagement y retención."
+    },
+    "devops": {
+      "title": "DevOps",
+      "description": "Pipelines de despliegue optimizados para innovación rápida y releases sin tiempo de inactividad."
+    }
+  },
+  "portfolio": {
+    "title": "Portafolio Seleccionado",
+    "viewAll": "Ver todos los proyectos",
+    "projects": {
+      "lumina": {
+        "title": "Lumina Dashboard",
+        "category": "Fintech"
+      },
+      "kinetix": {
+        "title": "Kinetix Commerce",
+        "category": "Retail"
+      },
+      "cloudObserver": {
+        "title": "CloudObserver Pro",
+        "category": "DevTools"
+      }
+    }
+  },
+  "process": {
+    "sectionLabel": "Nuestro Proceso",
+    "title": "Cómo Entregamos Calidad",
+    "subtitle": "Una metodología rigurosa y probada diseñada para velocidad y confiabilidad.",
+    "steps": {
+      "discovery": {
+        "title": "01. Descubrimiento",
+        "description": "Análisis profundo de los requerimientos de tu negocio y usuarios."
+      },
+      "architecture": {
+        "title": "02. Arquitectura",
+        "description": "Diseño de la base técnica para escala infinita."
+      },
+      "development": {
+        "title": "03. Desarrollo",
+        "description": "Sprints ágiles con testing continuo y feedback."
+      },
+      "deployment": {
+        "title": "04. Despliegue",
+        "description": "Release de alto rendimiento y optimización continua."
+      }
+    }
+  },
+  "cta": {
+    "title": "¿Listo para mejorar tu huella digital?",
+    "description": "Conecta con nuestro equipo de ingeniería hoy para una consulta técnica.",
+    "button": "Comenzar Ahora"
+  },
+  "contact": {
+    "badge": "SYSTEM_INIT_COMMUNICATIONS",
+    "titlePart1": "PONTE EN",
+    "titleHighlight": "CONTACTO",
+    "description": "¿Tienes un proyecto complejo en mente? Nuestro equipo de ingeniería está listo para arquitectar tu próximo salto digital. Construyamos algo extraordinario juntos.",
+    "form": {
+      "name": "Nombre Completo",
+      "namePlaceholder": "Tu nombre",
+      "email": "Correo Electrónico",
+      "emailPlaceholder": "tu@email.com",
+      "service": "Tipo de Servicio",
+      "servicePlaceholder": "Selecciona un servicio",
+      "serviceOptions": {
+        "webDev": "Desarrollo Web",
+        "cloud": "Arquitectura Cloud",
+        "uiux": "Diseño UI/UX",
+        "devops": "DevOps",
+        "consulting": "Consultoría"
+      },
+      "message": "Detalles del Proyecto",
+      "messagePlaceholder": "Cuéntanos sobre tu proyecto...",
+      "submit": "Enviar Mensaje",
+      "sending": "Enviando...",
+      "success": "¡Mensaje enviado correctamente!",
+      "error": "Error al enviar. Por favor intenta de nuevo."
+    },
+    "info": {
+      "office": "Oficina",
+      "officeAddress": "Ciudad de México, México",
+      "emailLabel": "Correo",
+      "emailValue": "hola@alt165.com",
+      "phone": "Teléfono",
+      "phoneValue": "+52 55 1234 5678",
+      "hours": "Horario",
+      "hoursValue": "Lun - Vie: 9:00 - 18:00"
+    }
+  },
+  "footer": {
+    "tagline": "Ingeniería de software de alta gama para empresas que demandan rendimiento, seguridad y elegancia.",
+    "navigation": "Navegación",
+    "solutions": "Soluciones",
+    "cloudMigrations": "Migraciones Cloud",
+    "apiDesign": "Diseño de API",
+    "aiIntegration": "Integración de IA",
+    "systemStatus": "Estado del Sistema",
+    "allOperational": "Todos los Sistemas Operativos",
+    "copyright": "© 2024 Alt165 Engineering Group LLC.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "cookies": "Cookies"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
+  "language": {
+    "es": "Español",
+    "en": "English"
+  }
+}

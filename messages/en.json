@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "title": "Alt165 | We Build the Future of the Web",
+    "description": "High-performance web platforms for the next generation of digital-first companies."
+  },
+  "nav": {
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "process": "Process",
+    "contact": "Contact",
+    "getQuote": "Get a Quote",
+    "startProject": "Start a Project"
+  },
+  "hero": {
+    "badge": "Engineering Excellence",
+    "titlePart1": "We Build the",
+    "titleHighlight": "Future",
+    "titlePart2": "of the Web",
+    "description": "High-performance web platforms for the next generation of digital-first companies. We transform complex logic into elegant interfaces.",
+    "cta": "Start a Project",
+    "viewPortfolio": "View Portfolio",
+    "liveOps": "Live Operations",
+    "uptime": "Uptime",
+    "speed": "Speed",
+    "security": "Security",
+    "encrypted": "L7 Encrypted"
+  },
+  "services": {
+    "sectionLabel": "Our Expertise",
+    "title": "Engineered for Scale, Designed for Humans.",
+    "subtitle": "Specializing in cutting-edge software development to power your digital growth.",
+    "webDev": {
+      "title": "Web Development",
+      "description": "Building scalable, responsive platforms using modern frameworks like React, Next.js, and Vue."
+    },
+    "cloud": {
+      "title": "Cloud Architecture",
+      "description": "Robust cloud-native solutions for high-availability systems powered by AWS and Azure."
+    },
+    "uiux": {
+      "title": "UI/UX Engineering",
+      "description": "Human-centric design paired with high-performance code to drive engagement and retention."
+    },
+    "devops": {
+      "title": "DevOps",
+      "description": "Streamlined deployment pipelines for rapid innovation and zero-downtime releases."
+    }
+  },
+  "portfolio": {
+    "title": "Selected Portfolio",
+    "viewAll": "View all projects",
+    "projects": {
+      "lumina": {
+        "title": "Lumina Dashboard",
+        "category": "Fintech"
+      },
+      "kinetix": {
+        "title": "Kinetix Commerce",
+        "category": "Retail"
+      },
+      "cloudObserver": {
+        "title": "CloudObserver Pro",
+        "category": "DevTools"
+      }
+    }
+  },
+  "process": {
+    "sectionLabel": "Our Process",
+    "title": "How We Ship Quality",
+    "subtitle": "A rigorous, battle-tested methodology designed for speed and reliability.",
+    "steps": {
+      "discovery": {
+        "title": "01. Discovery",
+        "description": "Deep dive into your business requirements and users."
+      },
+      "architecture": {
+        "title": "02. Architecture",
+        "description": "Mapping the technical foundation for infinite scale."
+      },
+      "development": {
+        "title": "03. Development",
+        "description": "Agile sprints with continuous testing and feedback."
+      },
+      "deployment": {
+        "title": "04. Deployment",
+        "description": "High-performance release and ongoing optimization."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to upgrade your digital footprint?",
+    "description": "Connect with our engineering team today for a technical consultation.",
+    "button": "Get Started Now"
+  },
+  "contact": {
+    "badge": "SYSTEM_INIT_COMMUNICATIONS",
+    "titlePart1": "GET IN",
+    "titleHighlight": "TOUCH",
+    "description": "Have a complex project in mind? Our engineering team is ready to architect your next digital leap. Let's build something extraordinary together.",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Your name",
+      "email": "Email Address",
+      "emailPlaceholder": "you@email.com",
+      "service": "Service Type",
+      "servicePlaceholder": "Select a service",
+      "serviceOptions": {
+        "webDev": "Web Development",
+        "cloud": "Cloud Architecture",
+        "uiux": "UI/UX Design",
+        "devops": "DevOps",
+        "consulting": "Consulting"
+      },
+      "message": "Project Details",
+      "messagePlaceholder": "Tell us about your project...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Error sending. Please try again."
+    },
+    "info": {
+      "office": "Office",
+      "officeAddress": "Mexico City, Mexico",
+      "emailLabel": "Email",
+      "emailValue": "hello@alt165.com",
+      "phone": "Phone",
+      "phoneValue": "+52 55 1234 5678",
+      "hours": "Hours",
+      "hoursValue": "Mon - Fri: 9:00 - 18:00"
+    }
+  },
+  "footer": {
+    "tagline": "High-end software engineering for companies that demand performance, security, and elegance.",
+    "navigation": "Navigation",
+    "solutions": "Solutions",
+    "cloudMigrations": "Cloud Migrations",
+    "apiDesign": "API Design",
+    "aiIntegration": "AI Integration",
+    "systemStatus": "System Status",
+    "allOperational": "All Systems Operational",
+    "copyright": "© 2024 Alt165 Engineering Group LLC.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookies"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "es": "Español",
+    "en": "English"
+  }
+}
